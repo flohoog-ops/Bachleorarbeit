@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(New-Item -ItemType File -Path \"g:\\\\Bachelorarbeit\\\\BA_PY_Skript\\\\build_exe.bat\" -Force)",
+      "Bash(Out-Null)",
+      "PowerShell(python -m py_compile \"g:\\\\Bachelorarbeit\\\\BA_PY_Skript\\\\pick_and_place_gui_v2.py\" 2>&1)",
+      "PowerShell(if \\($?\\) { \"OK\" })"
+    ]
+  }
+}
